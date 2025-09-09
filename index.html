@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScarLook - Moda para Mujer</title>
+    <style>
+        /* Estilos generales */
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        header {
+            background-color: #ff3366;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 1.2em;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #ff6680;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background-color: #ff99aa;
+        }
+
+        .hero {
+            background-image: url('https://images.unsplash.com/photo-1520962914887-8102f65079c1?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+        }
+
+        .hero h2 {
+            font-size: 3em;
+            text-align: center;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2em;
+            margin: 40px 0 20px;
+            color: #ff3366;
+        }
+
+        .products, .new-arrivals {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 0 40px 40px 40px;
+        }
+
+        .product-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+
+        .product-card:hover {
+            transform: scale(1.05);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .product-card h3 {
+            margin: 15px;
+            font-size: 1.2em;
+        }
+
+        .product-card p {
+            margin: 0 15px 15px;
+            color: #555;
+        }
+
+        .product-card button {
+            margin: 0 15px 15px;
+            padding: 10px 15px;
+            background-color: #ff3366;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .product-card button:hover {
+            background-color: #ff6680;
+        }
+
+        footer {
+            background-color: #ff3366;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>ScarLook</h1>
+        <p>Moda que te define</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Tienda</a>
+        <a href="#">Novedades</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <h2>Descubre tu estilo único</h2>
+    </section>
+
+    <!-- Productos Destacados -->
+    <h2 class="section-title">Productos Destacados</h2>
+    <section class="products">
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1602810315546-5a0d379db69e?auto=format&fit=crop&w=800&q=80" alt="Vestido elegante">
+            <h3>Vestido Elegante</h3>
+            <p>$49.99</p>
+            <button>Comprar</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1593032465170-3cc848a6e2b3?auto=format&fit=crop&w=800&q=80" alt="Blusa moderna">
+            <h3>Blusa Moderna</h3>
+            <p>$29.99</p>
+            <button>Comprar</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1562158070-5c92c2b7be3b?auto=format&fit=crop&w=800&q=80" alt="Pantalón casual">
+            <h3>Pantalón Casual</h3>
+            <p>$39.99</p>
+            <button>Comprar</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1600185361242-6f63f82a8f15?auto=format&fit=crop&w=800&q=80" alt="Chaqueta de moda">
+            <h3>Chaqueta Chic</h3>
+            <p>$59.99</p>
+            <button>Comprar</button>
+        </div>
+    </section>
+
+    <!-- Novedades -->
+    <h2 class="section-title">Novedades</h2>
+    <section class="new-arrivals">
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1593032457864-d0b7e345b37e?auto=format&fit=crop&w=800&q=80" alt="Falda moderna">
+            <h3>Falda Moderna</h3>
+            <p>$34.99</p>
+            <button>Comprar</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1520975863350-63aa3f43b90d?auto=format&fit=crop&w=800&q=80" alt="Top elegante">
+            <h3>Top Elegante</h3>
+            <p>$27.99</p>
+            <button>Comprar</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1615477437685-89f92e7d9d12?auto=format&fit=crop&w=800&q=80" alt="Vestido casual">
+            <h3>Vestido Casual</h3>
+            <p>$44.99</p>
+            <button>Comprar</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1520975667583-b29d258429b5?auto=format&fit=crop&w=800&q=80" alt="Chaqueta ligera">
+            <h3>Chaqueta Ligera</h3>
+            <p>$52.99</p>
+            <button>Comprar</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 ScarLook | Síguenos en:
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">TikTok</a>
+        </p>
+    </footer>
+</body>
+</html>
